@@ -1,0 +1,61 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# Build directories
+Debug/
+Release/
+Debug.win32/
+Release.win32/
+x64/
+x86/
+build/
+build-x86/
+out/
+bin/
+ipch/
+
+# Build files
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.pch
+*.tlog
+*.lastbuildstate
+*.log
+*.exp
+
+# Generated CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Distribution files
+/Game/
+/Output/
+/Backup/
+/Dependencies/
+/Redistributables/
+/ThirdParty/
+*.exe
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Cocos2d-x engine
+/cocos2d/
